@@ -71,7 +71,7 @@ export default function Register() {
         navigate("/login");
       } else {
         const result = await res.json();
-        alert(result.message || "Registration failed");
+        alert(result.message);
       }
     } catch (error) {
       console.error(error);
